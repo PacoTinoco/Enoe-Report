@@ -1,5 +1,13 @@
 [
  {
+  "id": 46860615620,
+  "fecha": "2026-12-02T04:23:39-06:00",
+  "evento": "schedule",
+  "tipo": "sin_publicacion",
+  "detalle": "Sin publicación hoy (2026-12-02). Pendiente: 2026_T4. Próxima publicación: 2026_T4 el 2027-02-25 06:00",
+  "url": "https://github.com/PacoTinoco/Enoe-Report/actions/runs/46860615620"
+ },
+ {
   "id": 46553175758,
   "fecha": "2026-11-30T19:25:42-06:00",
   "evento": "schedule",
